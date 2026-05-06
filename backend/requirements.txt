@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+kiteconnect
+python-dotenv
+langchain-openai
+pandas
+yfinance
+pydantic
+tradingagents
